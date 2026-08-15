@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Sofia patzan-->
+ <!--EJ7-->
+
+ <usuario>
+    <id>1</id>
+    <nombre>Sofia Patzan</nombre>
+    <email>sofiapatzan@emilianisomascos.edu.gt</email>
+    <activo>true</activo>
+ </usuario>

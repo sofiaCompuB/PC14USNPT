@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Sofia patzan-->
+ <!--EJ13-->
+
+ <categoria nombre="Tecnologia">
+    <libro titulo="learning Amazon web services"
+           autor="sofia patzan">
+           <precio>20USD</precio>
+        </libro>
+ </categoria>

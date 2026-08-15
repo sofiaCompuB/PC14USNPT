@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Sofia patzan-->
+ <!--EJ2-->
+
+ <profesor>
+   <nombre>sofia</nombre>
+   <apellido>Patzan</apellido>
+   <fecha-de-nacimiento>
+    <dia>21</dia>
+    <mes>4</mes>
+    <año>2009</año>
+   </fecha-de-nacimiento>
+ </profesor>

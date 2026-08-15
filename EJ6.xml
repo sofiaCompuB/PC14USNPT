@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<!-- Sofia patzan-->
+ <!--EJ6-->
+
+ <documento>
+    <encabezado>Guia de instalacion</encabezado>
+    <parrafo> Este es un parrafo de ejemplo 
+        que explique un paso de proceso</parrafo>
+    <lista  numerada= "si">
+        <item>paso1: conectar el equipo</item>
+        <item>paso2: configuracion de red</item>
+        <item>paso3: verificar la conexion</item>
+    </lista>
+</documento>

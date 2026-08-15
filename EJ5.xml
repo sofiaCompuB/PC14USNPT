@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+ <productos>
+    <producto>
+        <id>101</id>
+        <marca>Nike</marca>
+        <categoria>Camisa</categoria>
+        <precio>199.00</precio>
+    <producto>
+    </producto>
+        <id>102</id>
+        <marca>Adidas</marca>
+        <categoria>Sudaderas</categoria>
+        <precio>299.00</precio>
+    </producto>
+ </productos>

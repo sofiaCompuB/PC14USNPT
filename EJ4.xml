@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sofia patzan-->
+ <!--EJ4-->
+<factura>
+    <fecha>15/05/2024</fecha>
+    <cliente>
+        <nombre>Sofia patzan</nombre>
+        <id>CLT-001</id>
+    </cliente>
+    <total>1250.00</total>
+</factura>

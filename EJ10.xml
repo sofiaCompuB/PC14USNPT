@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Sofia patzan-->
+ <!--EJ10-->
+
+ <ListaInvitacion>
+    <familia>
+        <tia>
+            <nombre>Sofia</nombre>
+            <nombre>Karla</nombre>
+        </tia>
+    </familia>
+ </ListaInvitacion>
